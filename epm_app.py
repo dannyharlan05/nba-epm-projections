@@ -26,8 +26,14 @@ SHOW_SEASON_SO_FAR = True
 st.set_page_config(page_title="NBA EPM Projections", layout="wide")
 
 
+def stamp(*names):
+    """File modified times; passed to the loaders so a push with new artifacts refreshes the cache."""
+    return tuple(os.path.getmtime(os.path.join(ART, n)) if os.path.exists(os.path.join(ART, n)) else 0
+                 for n in names)
+
+
 @st.cache_data
-def load_artifacts():
+def load_artifacts(stamp):
     df = pd.read_parquet(os.path.join(ART, "predictions.parquet"))
     with open(os.path.join(ART, "meta.json")) as f:
         meta = json.load(f)
@@ -35,21 +41,21 @@ def load_artifacts():
 
 
 @st.cache_data
-def load_now():
+def load_now(stamp):
     """This season so far, run through the models (notebook's season-ended-today cell)."""
     p = os.path.join(ART, "predictions_now.parquet")
     return pd.read_parquet(p) if os.path.exists(p) else None
 
 
 @st.cache_data
-def load_wins():
+def load_wins(stamp):
     """Hand-entered preseason win projections (artifacts/win_projections.csv)."""
     p = os.path.join(ART, "win_projections.csv")
     return pd.read_csv(p) if os.path.exists(p) else None
 
 
 @st.cache_data
-def load_current_teams():
+def load_current_teams(stamp):
     """Current NBA rosters (artifacts/current_teams.csv, written by the notebook's roster cell)."""
     p = os.path.join(ART, "current_teams.csv")
     return pd.read_csv(p) if os.path.exists(p) else None
@@ -65,7 +71,7 @@ def _name_key(s):
 def apply_current_teams(cur: pd.DataFrame) -> pd.DataFrame:
     """Replace last season's team with the player's team now; not on a roster -> FA.
     Matches on nba_id when the artifacts carry it, otherwise on the player's name."""
-    ct = load_current_teams()
+    ct = load_current_teams(stamp("current_teams.csv"))
     if ct is None:
         return cur
     cur = cur.copy()
@@ -85,7 +91,7 @@ def apply_current_teams(cur: pd.DataFrame) -> pd.DataFrame:
 
 
 @st.cache_data
-def load_players():
+def load_players(stamp):
     """Rookie season + draft info per player (artifacts/players.csv, NBA API all-players + draft history)."""
     p = os.path.join(ART, "players.csv")
     return pd.read_csv(p) if os.path.exists(p) else None
@@ -95,13 +101,13 @@ def apply_player_info(cur: pd.DataFrame) -> pd.DataFrame:
     """Add rookie_season, draft_year, draft_round, draft_pick. Matches on nba_id when the
     artifacts carry it; otherwise via the roster file's nba_id, then on the player's name
     (a name shared by two players goes to the more recent one)."""
-    pl = load_players()
+    pl = load_players(stamp("players.csv"))
     if pl is None:
         return cur
     cur = cur.copy()
     info = pl.drop_duplicates("nba_id").set_index("nba_id")
     nid = cur["nba_id"] if "nba_id" in cur.columns else pd.Series(np.nan, index=cur.index)
-    ct = load_current_teams()
+    ct = load_current_teams(stamp("current_teams.csv"))
     if ct is not None and "data_name" in ct.columns:
         by_roster = (ct.dropna(subset=["data_name"]).assign(k=lambda x: x["data_name"].map(_name_key))
                      .drop_duplicates("k", keep=False).set_index("k")["nba_id"])
@@ -122,7 +128,7 @@ if not os.path.exists(os.path.join(ART, "predictions.parquet")):
     st.error("No artifacts found. Run `python build_artifacts.py` first.")
     st.stop()
 
-df, meta = load_artifacts()
+df, meta = load_artifacts(stamp("predictions.parquet", "meta.json"))
 CUR = meta["current_season"]
 
 # players who sat out the whole season carry status != "played"; older artifacts
@@ -174,7 +180,7 @@ def season_label(s):
 has_actual = "pred_epm_actual_1y" in df.columns and "cv_mae_actual" in meta
 
 # ----- view: projections made going into this season, or from this season so far -----
-df_now = load_now()
+df_now = load_now(stamp("predictions_now.parquet"))
 VIEW_INTO = f"Going into {season_label(CUR + 1)}"
 views = [VIEW_INTO]
 if SHOW_SEASON_SO_FAR and df_now is not None and len(df_now):
@@ -278,7 +284,7 @@ def proj_values(row):
     return yrs, vals
 
 
-wins = load_wins()
+wins = load_wins(stamp("win_projections.csv"))
 _names = (["Leaderboards", "Player", "Compare", "Backtest"]
           + (["Win projections"] if wins is not None else []) + ["Methodology"])
 _tabs = dict(zip(_names, st.tabs(_names)))
