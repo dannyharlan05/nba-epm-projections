@@ -54,8 +54,8 @@ nba_id,player_name,team,data_name
 1642847,Jeremiah Fears,NOP,Jeremiah Fears
 1629627,Zion Williamson,NOP,Zion Williamson
 1630529,Herbert Jones,NOP,Herbert Jones
-1629673,Jordan Poole,NOP,Jordan Poole
-1627749,Dejounte Murray,NOP,Dejounte Murray
+1630224,Jalen Green,NOP,Jalen Green
+1629008,Michael Porter Jr.,NOP,Michael Porter Jr.
 201599,DeAndre Jordan,NOP,DeAndre Jordan
 1643738,Malik Dia,NOP,
 1630570,Trendon Watford,NOP,Trendon Watford
@@ -63,17 +63,18 @@ nba_id,player_name,team,data_name
 1631121,Bryce McGowens,NOP,Bryce McGowens
 1642882,Julian Reese,NOP,Julian Reese
 1642358,AJ Johnson,NOP,AJ Johnson
+1629611,Terance Mann,NOP,Terance Mann
 1631255,Karlo Matković,NOP,Karlo Matkovic
 1642274,Yves Missi,NOP,Yves Missi
 1642852,Derik Queen,NOP,Derik Queen
 1631097,Bennedict Mathurin,NOP,Bennedict Mathurin
-1630530,Trey Murphy III,NOP,Trey Murphy III
 1630180,Saddiq Bey,NOP,Saddiq Bey
 1642855,Noa Essengue,CHI,Noa Essengue
 1630581,Josh Giddey,CHI,Josh Giddey
 1643517,Dailyn Swain,CHI,
 1627741,Buddy Hield,CHI,Buddy Hield
 1643410,Caleb Wilson,CHI,
+1641809,Drew Peterson,CHI,Drew Peterson
 1629651,Nic Claxton,CHI,Nicolas Claxton
 1631159,Leonard Miller,CHI,Leonard Miller
 1628380,Zach Collins,CHI,Zach Collins
@@ -108,8 +109,10 @@ nba_id,player_name,team,data_name
 1641715,Cam Whitmore,DEN,Cam Whitmore
 1631124,Julian Strawther,DEN,Julian Strawther
 1628963,Marvin Bagley III,DEN,Marvin Bagley III
+1627884,Derrick Jones Jr.,DEN,Derrick Jones Jr.
 1626145,Tyus Jones,DEN,Tyus Jones
 1642350,Trevon Brazile,DEN,
+1627739,Kris Dunn,DEN,Kris Dunn
 1642948,Ryan Nembhard,DEN,Ryan Nembhard
 201942,DeMar DeRozan,DEN,DeMar DeRozan
 1643813,Alpha Diallo,DEN,
@@ -117,10 +120,9 @@ nba_id,player_name,team,data_name
 1641747,DaRon Holmes II,DEN,DaRon Holmes II
 203999,Nikola Jokić,DEN,Nikola Jokic
 1642461,Spencer Jones,DEN,Spencer Jones
-1630192,Zeke Nnaji,DEN,Zeke Nnaji
 1629661,Cameron Johnson,DEN,Cameron Johnson
 1627750,Jamal Murray,DEN,Jamal Murray
-203932,Aaron Gordon,DEN,Aaron Gordon
+1629060,Rui Hachimura,DEN,Rui Hachimura
 1627780,Gary Payton II,GSW,Gary Payton II
 1642865,Yaxel Lendeborg,GSW,
 1641764,Brandin Podziemski,GSW,Brandin Podziemski
@@ -159,9 +161,7 @@ nba_id,player_name,team,data_name
 1643413,Keaton Wagler,LAC,
 203078,Bradley Beal,LAC,Bradley Beal
 1642920,Kobe Sanders,LAC,Kobe Sanders
-1627884,Derrick Jones Jr.,LAC,Derrick Jones Jr.
 1627742,Brandon Ingram,LAC,Brandon Ingram
-1627739,Kris Dunn,LAC,Kris Dunn
 1641711,Gradey Dick,LAC,Gradey Dick
 1629636,Darius Garland,LAC,Darius Garland
 201572,Brook Lopez,LAC,Brook Lopez
@@ -169,11 +169,12 @@ nba_id,player_name,team,data_name
 1642949,Yanic Konan Niederhäuser,LAC,Yanic Konan Niederhäuser
 1642394,Baba Miller,LAC,
 1629618,Jalen Pickett,LAC,Jalen Pickett
+1630192,Zeke Nnaji,LAC,Zeke Nnaji
 1641757,Jordan Miller,LAC,Jordan Miller
 1630543,Isaiah Jackson,LAC,Isaiah Jackson
 1642353,Cam Christie,LAC,Cam Christie
-1629060,Rui Hachimura,LAC,Rui Hachimura
 1629622,Max Strus,LAC,Max Strus
+203932,Aaron Gordon,LAC,Aaron Gordon
 1642876,Adou Thiero,LAL,Adou Thiero
 1629020,Jarred Vanderbilt,LAL,Jarred Vanderbilt
 1629680,Matisse Thybulle,LAL,Matisse Thybulle
@@ -235,10 +236,10 @@ nba_id,player_name,team,data_name
 1641740,Jaylen Clark,MIN,Jaylen Clark
 1630538,Bones Hyland,MIN,Nah'Shon Hyland
 1642262,Cody Williams,MIN,Cody Williams
+1641780,Johni Broome,MIN,Johni Broome
 1630245,Ayo Dosunmu,MIN,Ayo Dosunmu
 1642389,Zyon Pullin,MIN,Zyon Pullin
 1642866,Joan Beringer,MIN,Joan Beringer
-1641780,Johni Broome,MIN,Johni Broome
 1630228,Jonathan Kuminga,MIN,Jonathan Kuminga
 203497,Rudy Gobert,MIN,Rudy Gobert
 1642912,Isaiah Evans,MIN,
@@ -249,13 +250,13 @@ nba_id,player_name,team,data_name
 1631165,Keon Ellis,BKN,Keon Ellis
 1642874,Danny Wolf,BKN,Danny Wolf
 1642962,Drake Powell,BKN,Drake Powell
+1630530,Trey Murphy III,BKN,Trey Murphy III
 1642856,Egor Dëmin,BKN,Egor Dëmin
 1643538,Joshua Jefferson,BKN,
 1642849,Nolan Traore,BKN,Nolan Traore
+1629673,Jordan Poole,BKN,Jordan Poole
 1629021,Moritz Wagner,BKN,Moritz Wagner
-1629611,Terance Mann,BKN,Terance Mann
 1641761,Grant Nelson,BKN,Grant Nelson
-1629008,Michael Porter Jr.,BKN,Michael Porter Jr.
 1630549,Day'Ron Sharpe,BKN,Day'Ron Sharpe
 1641730,Noah Clowney,BKN,Noah Clowney
 203944,Julius Randle,BKN,Julius Randle
@@ -285,6 +286,7 @@ nba_id,player_name,team,data_name
 1630217,Desmond Bane,ORL,Desmond Bane
 1630591,Jalen Suggs,ORL,Jalen Suggs
 1631094,Paolo Banchero,ORL,Paolo Banchero
+1629645,Kevin Porter Jr.,ORL,Kevin Porter Jr.
 1631288,Jamal Cain,ORL,Jamal Cain
 202696,Nikola Vučević,ORL,Nikola Vucevic
 1642859,Jase Richardson,ORL,Jase Richardson
@@ -301,6 +303,7 @@ nba_id,player_name,team,data_name
 1629614,Andrew Nembhard,IND,Andrew Nembhard
 1643552,Braden Smith,IND,
 1641716,Jarace Walker,IND,Jarace Walker
+1631104,Blake Wesley,IND,Blake Wesley
 204456,T.J. McConnell,IND,T.J. McConnell
 1626162,Kelly Oubre Jr.,IND,Kelly Oubre Jr.
 1642277,Johnny Furphy,IND,Johnny Furphy
@@ -333,7 +336,7 @@ nba_id,player_name,team,data_name
 1642346,Ryan Dunn,PHX,Ryan Dunn
 1631166,Drew Timme,PHX,Drew Timme
 1628415,Dillon Brooks,PHX,Dillon Brooks
-1630224,Jalen Green,PHX,Jalen Green
+1627749,Dejounte Murray,PHX,Dejounte Murray
 1628379,Luke Kennard,PHX,Luke Kennard
 1642863,Khaman Maluach,PHX,Khaman Maluach
 1642345,Oso Ighodaro,PHX,Oso Ighodaro
@@ -366,10 +369,10 @@ nba_id,player_name,team,data_name
 1631321,Sidy Cissoko,POR,Sidy Cissoko
 1628370,Malik Monk,SAC,Malik Monk
 1642951,Sean Pedulla,SAC,
-1629216,Gabe Vincent,SAC,Gabe Vincent
 1643411,Darius Acuff Jr.,SAC,
 203897,Zach LaVine,SAC,Zach LaVine
 1630173,Precious Achiuwa,SAC,Precious Achiuwa
+1629216,Gabe Vincent,SAC,Gabe Vincent
 1627734,Domantas Sabonis,SAC,Domantas Sabonis
 1631099,Keegan Murray,SAC,Keegan Murray
 1629631,De'Andre Hunter,SAC,De'Andre Hunter
@@ -381,7 +384,6 @@ nba_id,player_name,team,data_name
 1642284,Alex Karaban,SAC,
 1643567,Emanuel Sharp,SAC,
 1642875,Maxime Raynaud,SAC,Maxime Raynaud
-203486,Mason Plumlee,SAC,Mason Plumlee
 1629162,Jordan McLaughlin,SAS,Jordan McLaughlin
 1641705,Victor Wembanyama,SAS,Victor Wembanyama
 1642844,Dylan Harper,SAS,Dylan Harper
@@ -417,13 +419,13 @@ nba_id,player_name,team,data_name
 1629026,Kenrich Williams,OKC,Kenrich Williams
 1642260,Nikola Topić,OKC,Nikola Topić
 1628392,Isaiah Hartenstein,OKC,Isaiah Hartenstein
+1642615,Tyreke Key,TOR,
 1642347,Jamal Shead,TOR,Jamal Shead
 202695,Kawhi Leonard,TOR,Kawhi Leonard
 1630567,Scottie Barnes,TOR,Scottie Barnes
 1630193,Immanuel Quickley,TOR,Immanuel Quickley
 1643558,Jaden Bradley,TOR,
 1629628,RJ Barrett,TOR,RJ Barrett
-1641755,Kevin McCullar Jr.,TOR,Kevin McCullar Jr.
 1642927,Nate Bittle,TOR,
 203937,Kyle Anderson,TOR,Kyle Anderson
 1642266,Ja'Kobe Walter,TOR,Ja'Kobe Walter
@@ -443,12 +445,12 @@ nba_id,player_name,team,data_name
 1642268,Isaiah Collier,UTA,Isaiah Collier
 1629004,Svi Mykhailiuk,UTA,Svi Mykhailiuk
 1629637,Jaxson Hayes,UTA,Jaxson Hayes
-1628396,Tony Bradley,UTA,Tony Bradley
 1642846,Ace Bailey,UTA,Ace Bailey
 1628991,Jaren Jackson Jr.,UTA,Jaren Jackson Jr.
 1629006,Josh Okogie,UTA,Josh Okogie
 1643408,Darryn Peterson,UTA,
 1628374,Lauri Markkanen,UTA,Lauri Markkanen
+1630560,Cam Thomas,UTA,Cam Thomas
 1641729,Brice Sensabaugh,UTA,Brice Sensabaugh
 203994,Jusuf Nurkić,UTA,Jusuf Nurkic
 1628964,Mo Bamba,UTA,Mo Bamba
@@ -482,10 +484,10 @@ nba_id,player_name,team,data_name
 1642848,Tre Johnson,WAS,Tre Johnson
 1630264,Anthony Gill,WAS,Anthony Gill
 1642273,Kyshawn George,WAS,Kyshawn George
+1642578,John Ukomadu,WAS,
 1642259,Alex Sarr,WAS,Alexandre Sarr
 203114,Khris Middleton,WAS,Khris Middleton
 203076,Anthony Davis,WAS,Anthony Davis
-1641736,Reece Beekman,WAS,Reece Beekman
 1642860,Will Riley,WAS,Will Riley
 1643590,Felix Okpara,WAS,
 1631105,Jalen Duren,DET,Jalen Duren

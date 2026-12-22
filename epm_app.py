@@ -19,9 +19,9 @@ from sklearn.isotonic import IsotonicRegression
 
 ART = "artifacts"
 HORIZONS = [1, 2, 3, 4, 5]
-# "If the season ended today" view (artifacts/predictions_now.parquet). Off until
-# Dunks & Threes posts observed EPM for the season in progress.
-SHOW_SEASON_SO_FAR = False
+# "If the season ended today" view (artifacts/predictions_now.parquet, from longterm_darko's
+# season-ended-today cell, which pulls this season's EPM from the Dunks & Threes API).
+SHOW_SEASON_SO_FAR = True
 
 st.set_page_config(page_title="NBA EPM Projections", layout="wide")
 
@@ -189,12 +189,12 @@ if IS_NOW:
     df, CUR = df_now, NOW_SEASON
     if "status" not in df.columns:
         df["status"] = "played"
-    has_actual = False          # observed EPM isn't used for the season in progress
+    has_actual = has_actual and df["epm_actual_now"].notna().any()
     _asof = df["as_of"].max() if "as_of" in df.columns else pd.NaT
     st.caption(f"{season_label(CUR)} so far"
                + (f", regular-season games through {pd.Timestamp(_asof):%b %d}" if pd.notna(_asof)
                   else ", no regular-season games yet (box stats are EPM's own estimates)")
-               + ". Predictive EPM only, and early-season numbers swing a lot.")
+               + ". Early-season numbers swing a lot.")
 else:
     st.caption(f"EPM projections 1 to 5 years out. Current season: {CUR}.")
 NOW_LABEL = "so far" if IS_NOW else "current"
@@ -552,10 +552,10 @@ with tab_method:
 ### If the season ended today
 
 The second view runs the same trained models on the season in progress, as if it stopped
-now: this season's predicted EPM and DARKO so far, regular-season box stats so far (players
-with no qualifying games yet use EPM's own per-100 estimates), and games played scaled to
-a full season. Nothing is retrained on the partial season. It is predictive EPM only, and
-early in the year it rests on a handful of games, so expect it to move a lot week to week.
+now: this season's observed and predicted EPM so far, regular-season box stats so far
+(players with no qualifying games yet use EPM's own per-100 estimates), and games played
+scaled to a full season. Nothing is retrained on the partial season. Early in the year it
+rests on a handful of games, so expect it to move a lot week to week.
 
 """ if len(views) > 1 else "")
     st.markdown(f"""

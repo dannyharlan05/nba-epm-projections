@@ -321,6 +321,7 @@ nba_id,player_name,rookie_season,last_season,draft_year,draft_round,draft_pick
 1628971,Bruce Brown,2019,2026,2018,2,42
 359,Chucky Brown,1990,2002,1989,2,43
 2245,Damone Brown,2002,2005,2001,2,36
+1642468,Darius Brown,2026,2026,,,
 244,Dee Brown,1991,2002,1990,1,19
 200793,Dee Brown,2007,2009,2006,2,46
 201974,Derrick Brown,2010,2012,2009,2,40
@@ -342,7 +343,6 @@ nba_id,player_name,rookie_season,last_season,draft_year,draft_round,draft_pick
 200769,Shannon Brown,2007,2015,2006,1,25
 1628425,Sterling Brown,2018,2023,2017,2,46
 2357,Tierre Brown,2002,2005,,,
-1642468,Darius Brown II,2026,2026,,,
 1630535,Greg Brown III,2022,2024,2021,2,43
 1629718,Charlie Brown Jr.,2020,2024,,,
 1630602,Chaundee Brown Jr.,2022,2022,,,
@@ -1372,6 +1372,7 @@ nba_id,player_name,rookie_season,last_season,draft_year,draft_round,draft_pick
 1631117,Walker Kessler,2023,2027,2022,1,22
 1930,Lari Ketner,2000,2001,1999,2,49
 1630296,Braxton Key,2022,2025,,,
+1642615,Tyreke Key,2027,2027,,,
 2751,Viktor Khryapa,2005,2008,2004,1,22
 467,Jason Kidd,1995,2013,1994,1,2
 1629742,Stanton Kidd,2020,2020,,,
@@ -1616,7 +1617,7 @@ nba_id,player_name,rookie_season,last_season,draft_year,draft_round,draft_pick
 1741,Jelani McCoy,1999,2008,1998,2,33
 200840,Chris McCray,2007,2007,,,
 1628571,Erik McCree,2018,2018,,,
-1641755,Kevin McCullar Jr.,2025,2027,2024,2,56
+1641755,Kevin McCullar Jr.,2025,2026,2024,2,56
 1626191,Chris McCullough,2016,2018,2015,1,29
 1630183,Jaden McDaniels,2021,2027,2020,1,28
 1629667,Jalen McDaniels,2020,2025,2019,2,52
@@ -1733,7 +1734,7 @@ nba_id,player_name,rookie_season,last_season,draft_year,draft_round,draft_pick
 202721,Darius Morris,2012,2015,2011,2,41
 1628537,Jaylen Morris,2018,2022,,,
 202693,Markieff Morris,2012,2025,2011,1,13
-1628420,Monte Morris,2018,2026,2017,2,51
+1628420,Monté Morris,2018,2026,2017,2,51
 201043,Randolph Morris,2007,2010,,,
 2242,Terence Morris,2002,2006,2001,2,33
 202694,Marcus Morris Sr.,2012,2024,2011,1,14
@@ -1941,7 +1942,7 @@ nba_id,player_name,rookie_season,last_season,draft_year,draft_round,draft_pick
 1643007,Taelon Peter,2026,2026,2025,2,54
 1628409,Alec Peters,2018,2018,2017,2,54
 1643408,Darryn Peterson,2027,2027,2026,1,2
-1641809,Drew Peterson,2024,2026,,,
+1641809,Drew Peterson,2024,2027,,,
 2050,Morris Peterson,2001,2011,2000,1,21
 101130,Johan Petro,2006,2013,2005,1,25
 1630196,Filip Petrusev,2024,2024,2021,2,50
@@ -1982,7 +1983,7 @@ nba_id,player_name,rookie_season,last_season,draft_year,draft_round,draft_pick
 1629007,Jontay Porter,2020,2024,,,
 345,Terry Porter,1986,2002,1985,1,24
 1641854,Craig Porter Jr.,2024,2027,,,
-1629645,Kevin Porter Jr.,2020,2026,2019,1,30
+1629645,Kevin Porter Jr.,2020,2027,2019,1,30
 1629008,Michael Porter Jr.,2019,2027,2018,1,14
 203490,Otto Porter Jr.,2014,2024,2013,1,3
 1626171,Bobby Portis Jr.,2016,2027,2015,1,22
@@ -2413,7 +2414,7 @@ nba_id,player_name,rookie_season,last_season,draft_year,draft_round,draft_pick
 203519,Adonis Thomas,2014,2014,,,
 2873,Billy Thomas,2005,2008,,,
 1630271,Brodric Thomas,2021,2022,,,
-1630560,Cam Thomas,2022,2026,2021,1,27
+1630560,Cam Thomas,2022,2027,2021,1,27
 2041,Etan Thomas,2002,2011,2000,1,12
 202738,Isaiah Thomas,2012,2024,2011,2,60
 1975,Jamel Thomas,2000,2001,,,
@@ -2491,6 +2492,7 @@ nba_id,player_name,rookie_season,last_season,draft_year,draft_round,draft_pick
 2137,Ime Udoka,2004,2011,,,
 2757,Beno Udrih,2005,2017,2004,1,28
 101146,Roko Ukic,2009,2010,2005,2,41
+1642578,John Ukomadu,2027,2027,,,
 1627755,Tyler Ulis,2017,2019,2016,2,34
 1630649,Stanley Umude,2023,2026,,,
 1627784,Jarrod Uthoff,2017,2020,,,
